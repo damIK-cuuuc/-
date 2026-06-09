@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вздремни, если сможешь</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#05070d;
+--card:#101520;
+--accent:#7c3aed;
+--text:#ffffff;
+--muted:#b8c1d1;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.85)),
+url("https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.badge{
+display:inline-block;
+padding:8px 18px;
+background:rgba(124,58,237,.25);
+border:1px solid rgba(124,58,237,.4);
+border-radius:50px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:clamp(3rem,8vw,6rem);
+font-weight:800;
+line-height:1;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.3rem;
+color:var(--muted);
+max-width:700px;
+margin:auto;
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+font-size:2.5rem;
+margin-bottom:20px;
+text-align:center;
+}
+
+.desc{
+max-width:850px;
+margin:auto;
+text-align:center;
+color:var(--muted);
+line-height:1.8;
+}
+
+.features{
+margin-top:50px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--card);
+padding:30px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.05);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card h3{
+margin-bottom:12px;
+}
+
+.card p{
+color:var(--muted);
+line-height:1.7;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery div{
+height:220px;
+border-radius:16px;
+background:linear-gradient(135deg,#1a2030,#0f172a);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:1.2rem;
+color:#8fa0c7;
+}
+
+footer{
+padding:40px;
+text-align:center;
+color:#7e8aa3;
+border-top:1px solid rgba(255,255,255,.05);
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="hero-content">
+
+<div class="badge">
+СИМУЛЯТОР СТУДЕНТА
+</div>
+
+<h1>ВЗДРЕМНИ,<br>ЕСЛИ СМОЖЕШЬ</h1>
+
+<p>
+Лекция длится бесконечно долго. Глаза закрываются сами собой.
+Твоя задача — поспать на паре и не попасться преподавателю.
+</p>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Об игре</h2>
+
+<p class="desc">
+«Вздремни, если сможешь» — юмористическая игра про студента,
+который пытается выспаться прямо на занятии. Следите за преподавателем,
+делайте вид, что внимательно слушаете лекцию, вовремя просыпайтесь
+и не позволяйте себя разоблачить.
+</p>
+
+<div class="features">
+
+<div class="card">
+<h3>😴 Сон на паре</h3>
+<p>
+Набирайте шкалу сна, пока преподаватель отвлечён.
+</p>
+</div>
+
+<div class="card">
+<h3>👨‍🏫 Следите за преподом</h3>
+<p>
+Если преподаватель посмотрит в вашу сторону, придётся быстро проснуться.
+</p>
+</div>
+
+<div class="card">
+<h3>📚 Студенческое выживание</h3>
+<p>
+Слишком долго спите — попадётесь. Слишком мало — проиграете от усталости.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Игровые ситуации</h2>
+
+<div class="gallery">
+<div>Лекция по математике</div>
+<div>Семинар в аудитории</div>
+<div>Неожиданный вопрос преподавателя</div>
+</div>
+</section>
+
+<footer>
+© 2026 • Вздремни, если сможешь
+</footer>
+
+</body>
+</html>
